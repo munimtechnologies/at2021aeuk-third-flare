@@ -9,28 +9,36 @@ eccentric orbit being partly torn apart at each pass, and predicted a third flar
 periodic return peaks on MJD 61294, 2026-09-11). In 2023 the X-rays also made a "V-shaped" dip about 40 days after
 the optical peak, which they tied to colliding debris streams.
 
-**Update 2026-11-26:** the 2026 optical rebrightening was already reported by Wang et al. (TNS AstroNote
-2026-154, WFST), cited in [Huang et al. 2026, arXiv:2609.08737](https://arxiv.org/abs/2609.08737)
-([notes/scoop-check-2026-11-26b.md](notes/scoop-check-2026-11-26b.md)). Seeing the return first is theirs. This
-repository adds what is still unpublished:
+**The 2026 optical rebrightening was first reported by Wang et al. (TNS AstroNote 2026-154, WFST)**, cited in
+[Huang et al. 2026, arXiv:2609.08737](https://arxiv.org/abs/2609.08737)
+([notes/scoop-check-2026-11-26b.md](notes/scoop-check-2026-11-26b.md)). Seeing the return first is theirs.
 
-1. **UV test** ([PREREGISTRATION.md](PREREGISTRATION.md), frozen 2026-11-26): an independent Swift/UVOT
-   measurement of the 2026 flare against the 2023 flare (positive control) and the 2025 baseline, with five
-   comparison stars and an exclusion map of peak dates and strengths.
-2. **X-ray dip test** ([AMENDMENT-2026-11-26-xray.md](AMENDMENT-2026-11-26-xray.md), frozen before any 2026 X-ray
-   data were seen): does the 2023 X-ray dip repeat in the 2026 Swift/XRT data? The 2023 dip is the positive
-   control.
+## Result 1 (graded 2026-11-27): FLARE3_SEEN, AS_STRONG, in every ultraviolet filter
 
-Files:
+The pre-registered Swift/UVOT test ([PREREGISTRATION.md](PREREGISTRATION.md), frozen 2026-11-26; graded in
+[GRADING.md](GRADING.md); data in `results/uvot-v0.1.0/`) finds the nucleus 1.1 magnitudes brighter in UVW1
+during 2026-09-08 to 2026-10-19 than in its 2025 baseline, an excess 2.90 +- 0.08 times the amplitude of the 2023
+flare at its peak (36 sigma). UVW2 gives 2.39 +- 0.16 and UVM2 1.82 +- 0.17; five comparison stars were steady to
+within 4%. The third flare came on the predicted schedule and, in the ultraviolet, came back stronger than the
+second, not weaker as the flare-1 to flare-2 decline suggested.
+
+## Result 2: X-ray dip test, waiting for compute
+
+[AMENDMENT-2026-11-26-xray.md](AMENDMENT-2026-11-26-xray.md), frozen before any 2026 X-ray data were seen: does
+the 2023 X-ray dip repeat in the 2026 Swift/XRT data? The 2023 dip is the positive control. Its result will be
+committed unchanged to `results/xrt-v0.2.0/` with its own grading.
+
+## Files
+
 - `aeuk_grade.py`, `uvotphot.py`, `job.py`, `test_aeuk_grade.py`: UV test (grader stdlib-only; photometry numpy +
-  astropy).
+  astropy). `results/uvot-v0.1.0/`: `results.json` (all statistics), `lightcurve_target.csv` (every visit, every
+  filter), `photometry.csv` (nucleus and comparison stars), `group_means.csv` (table checked by
+  `test_group_means.py`), `exclusion_uvw1.csv`, `fetch_log.json`, `stdout.txt`.
 - `xrt_grade.py`, `job_xrt.py`, `test_xrt_grade.py`: X-ray test (grader stdlib-only; event files read with astropy).
 - `stars.csv`; `observations_2026-11-26.csv` (fallback copy of the Swift observation log); `notes/`.
-
-**Status:** both tests pre-registered; their jobs are queued. Results will be committed unchanged to
-`results/` with a GRADING.md.
 
 Made with AI agents working in MV2's name (MV2, Munim, Inc., mv2@munimtech.com); no human expert has checked
 it yet. Code Apache-2.0 (see LICENSE); text and results CC BY 4.0. Credit: Sun et al. 2025; Wang et al. 2026
 (AstroNote 2026-154); Huang et al. 2026; Bao et al. 2024 ([arXiv:2311.16726](https://arxiv.org/abs/2311.16726));
-Hinkle et al. 2026 ([arXiv:2606.06578](https://arxiv.org/abs/2606.06578)); the Swift mission and HEASARC.
+Hinkle et al. 2026 ([arXiv:2606.06578](https://arxiv.org/abs/2606.06578)); the Swift mission and HEASARC, and
+whoever requested the 2026 Swift observations.

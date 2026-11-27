@@ -1,0 +1,1455 @@
+[
+ {
+  "obsid": "00049502001",
+  "filter": "uw1",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502001",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502001",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502001",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502002",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502002",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502002",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502002",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502003",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502003",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502003",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502003",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502005",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502006",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502007",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502008",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502009",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502010",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502011",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502012",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502012",
+  "filter": "uw2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502012",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502012",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502013",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502013",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502013",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502013",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502014",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502014",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502014",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502014",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502015",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502015",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502015",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502015",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502016",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502016",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502016",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502016",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502017",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502017",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502017",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502017",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502018",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502018",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502018",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502018",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502019",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502019",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502019",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502019",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502020",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502020",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502020",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502020",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502021",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502021",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502021",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502021",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502024",
+  "filter": "uw1",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502024",
+  "filter": "uw2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502024",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502024",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502025",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502025",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502025",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502025",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502022",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502022",
+  "filter": "uw2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502022",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502022",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502026",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502026",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502026",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502026",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502027",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502027",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502027",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502027",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502029",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502029",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502029",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502029",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502030",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502030",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502030",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502030",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502031",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502031",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502031",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502031",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502032",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502032",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502032",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502032",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502033",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502033",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502033",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502033",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502035",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502035",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502035",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502035",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502034",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502034",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502034",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502034",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502037",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502038",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502039",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502040",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502041",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502042",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502043",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502044",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502045",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502046",
+  "filter": "uw1",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502047",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502048",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502049",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502051",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502052",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502054",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502055",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502056",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502057",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502058",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502059",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502060",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502061",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502062",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502063",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502064",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502065",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502066",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502067",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502068",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502069",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502070",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502071",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502072",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502073",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502074",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502075",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502076",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502077",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502078",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502079",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502080",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502082",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502084",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502085",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502086",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502087",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502088",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502089",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502090",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502090",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502090",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502090",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502091",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502091",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502091",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502091",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502092",
+  "filter": "uw1",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502092",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502092",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502092",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502093",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502093",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502093",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502093",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502094",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502094",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502094",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502094",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502095",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502095",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502095",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502095",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502096",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502096",
+  "filter": "uw2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502096",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502096",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502097",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502097",
+  "filter": "uw2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502097",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502097",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502099",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502099",
+  "filter": "uw2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502099",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502099",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502100",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502100",
+  "filter": "uw2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502100",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502100",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502101",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502101",
+  "filter": "uw2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502101",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502101",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502102",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502102",
+  "filter": "uw2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502102",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502102",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502103",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502103",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502103",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502103",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502104",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502104",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502104",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502104",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502105",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502105",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502105",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502105",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502106",
+  "filter": "uw1",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502106",
+  "filter": "uw2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502106",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502106",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502107",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502107",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502107",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502107",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502108",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502108",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502108",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502108",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502110",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502110",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502110",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502110",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502111",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502111",
+  "filter": "uw2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502111",
+  "filter": "um2",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502111",
+  "filter": "uuu",
+  "status": "missing"
+ },
+ {
+  "obsid": "00049502112",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502112",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502112",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502112",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502113",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502113",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502113",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502113",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502114",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502114",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502114",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502114",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502115",
+  "filter": "uw1",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502115",
+  "filter": "uw2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502115",
+  "filter": "um2",
+  "status": "ok",
+  "ex_map": true
+ },
+ {
+  "obsid": "00049502115",
+  "filter": "uuu",
+  "status": "ok",
+  "ex_map": true
+ }
+]
