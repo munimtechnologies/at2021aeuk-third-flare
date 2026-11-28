@@ -44,6 +44,15 @@ Graded in [GRADING-xray.md](GRADING-xray.md); job output unchanged in `results/x
   0.065 +- 0.050 of the 2025 level (a 94% drop), and it matches the 2023 dip (ratio 1.4 +- 1.2). The X-ray/UV
   anti-correlation of 2023 repeated in 2026. Not a graded result; evidence to be checked.
 
+## Open forecast (frozen 2026-11-28): the X-rays should come back near 2027-02-11
+
+[AMENDMENT-2026-11-28-xray-recovery.md](AMENDMENT-2026-11-28-xray-recovery.md), frozen when the last Swift visit
+was 2026-10-19 and no later data existed. In 2023 the X-rays returned 150.2-157.3 days after the optical peak. If
+the dark phase is locked to each passage, the 2026 X-rays return near MJD 61447.8 (2027-02-11): dark through
+2027-01-12, bright from 2027-03-13 to 2027-06-13. Graded once, on or after 2027-06-14, by `recovery.py` v0.1.0
+(`test_recovery.py`; windows and dates in `results/recovery-v0.1.0/forecast.json`). Outcomes: RECOVERED_EARLY,
+RECOVERED_ON_SCHEDULE (STRONG/WEAK), STILL_DARK, UNCLEAR, NO_DATA. State at freezing: NOT_YET.
+
 ## Files
 
 - `aeuk_grade.py`, `uvotphot.py`, `job.py`, `test_aeuk_grade.py`: UV test (grader stdlib-only; photometry numpy +
@@ -55,6 +64,7 @@ Graded in [GRADING-xray.md](GRADING-xray.md); job output unchanged in `results/x
 - `xrt_grade.py`, `job_xrt.py`, `test_xrt_grade.py`: X-ray test (grader stdlib-only; event files read with astropy).
   `results/xrt-v0.2.0/`: `xrt_results.json`, `xrt_visits.csv` (every visit), `xrt_summary.md`, `xrt_fetch_log.json`,
   `stdout.txt`; `xray_posthoc.csv` (post hoc, from `xray_posthoc.py`, checked by `test_xray_posthoc.py`).
+- `recovery.py`, `test_recovery.py`, `results/recovery-v0.1.0/forecast.json`: frozen X-ray recovery forecast.
 - `stars.csv`; `observations_2026-11-26.csv` (fallback copy of the Swift observation log); `notes/`.
 
 Made with AI agents working in MV2's name (MV2, Munim, Inc., mv2@munimtech.com); no human expert has checked

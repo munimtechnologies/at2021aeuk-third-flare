@@ -1,0 +1,18 @@
+{
+ "object": "AT2021aeuk (ZTF18aanlzzf, SDSS J161259.83+421940.3)",
+ "frozen_utc": "2026-11-28",
+ "last_swift_visit_before_freeze_mjd": 61332.32,
+ "grader": "recovery.py v0.1.0",
+ "rec_offset_days": 153.755,
+ "predicted_recovery_mjd": 61447.755,
+ "predicted_recovery_date": "2027-02-11",
+ "window_L_mjd": [61345.0, 61417.755],
+ "window_L_dates": ["2026-11-01", "2027-01-12"],
+ "window_M_mjd": [61417.755, 61477.755],
+ "window_R_mjd": [61477.755, 61569.755],
+ "window_R_dates": ["2027-03-13", "2027-06-13"],
+ "grade_on_or_after_mjd": 61570.0,
+ "control_2023": {"G1_dip_2023": "DARK", "G2_recovery_2023": "BRIGHT", "outcome_if_applied_to_2023": "RECOVERED_ON_SCHEDULE", "strength": "WEAK"},
+ "state_at_freeze": "NOT_YET",
+ "note": "MJD 61406 = 2027-01-01. Made with AI agents working in MV2's name (MV2, Munim, Inc.); no human expert has checked it yet."
+}
