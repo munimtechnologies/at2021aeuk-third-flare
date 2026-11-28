@@ -1,0 +1,32 @@
+key,value,err,note
+n_B1,12,,visits >= 100 s
+rate_B1,0.008047407170040082,0.0007450373706693488,"pooled net count rate, 0.3-10 keV, counts/s"
+n_CX,19,,visits >= 100 s
+rate_CX,0.00038305051156746885,0.00018110750407110353,"pooled net count rate, 0.3-10 keV, counts/s"
+n_WA,7,,visits >= 100 s
+rate_WA,0.0008778387341946724,0.000589159589934953,"pooled net count rate, 0.3-10 keV, counts/s"
+n_WB,4,,visits >= 100 s
+rate_WB,0.0002329977420912274,0.0005560863505819389,"pooled net count rate, 0.3-10 keV, counts/s"
+n_W,11,,visits >= 100 s
+rate_W,0.000521355,0.000399204,"pooled net count rate, 0.3-10 keV, counts/s"
+D_CX,0.0475992,0.0229325,"rate / rate_B1, Poisson-only error (frozen formula without s_var)"
+zdip_CX,41.53,,"(1 - D) / sigma, Poisson-only"
+D_WA,0.109083,0.0739044,"rate / rate_B1, Poisson-only error (frozen formula without s_var)"
+zdip_WA,12.055,,"(1 - D) / sigma, Poisson-only"
+D_WB,0.0289532,0.0691533,"rate / rate_B1, Poisson-only error (frozen formula without s_var)"
+zdip_WB,14.042,,"(1 - D) / sigma, Poisson-only"
+D_W,0.0647851,0.0499678,"rate / rate_B1, Poisson-only error (frozen formula without s_var)"
+zdip_W,18.716,,"(1 - D) / sigma, Poisson-only"
+D_W_upper3sigma,0.214688,,Poisson-only 3-sigma upper limit on D_W
+W_over_CX,1.36106,1.22486,2026 pooled rate / 2023 dip pooled rate
+U_W_vs_B1,0,,pairs where the first set's visit is brighter; of 132
+p_W_vs_B1,7.39602e-07,,"exact one-sided Mann-Whitney, 11 vs 12 visits"
+U_CX_vs_B1,0,,pairs where the first set's visit is brighter; of 228
+p_CX_vs_B1,7.08614e-09,,"exact one-sided Mann-Whitney, 19 vs 12 visits"
+U_W_vs_ref,4,,pairs where the first set's visit is brighter; of 561
+p_W_vs_ref,2.360945e-11,,"exact one-sided Mann-Whitney, 11 vs 51 visits"
+n_ref,51,,visits before 2026 outside MJD 59920-60140
+max_rate_W,0.0028529011009550357,,"brightest 2026 visit, counts/s"
+n_ref_le_max_W,3,,reference visits as faint as the brightest 2026 one
+min_rate_B1,0.0032271675059801475,,faintest 2025 visit
+max_rate_CX,0.0016265107222217285,,brightest 2023-dip visit

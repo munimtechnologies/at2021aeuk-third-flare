@@ -6,8 +6,8 @@ with it?**
 AT2021aeuk, in the nucleus of a narrow-line Seyfert 1 galaxy at z = 0.234, flared in 2019 and again in early 2023,
 1302 days apart. Sun et al. 2025 ([arXiv:2501.01824](https://arxiv.org/abs/2501.01824)) proposed a star on an
 eccentric orbit being partly torn apart at each pass, and predicted a third flare in September 2026 (a strictly
-periodic return peaks on MJD 61294, 2026-09-11). In 2023 the X-rays also made a "V-shaped" dip about 40 days after
-the optical peak, which they tied to colliding debris streams.
+periodic return peaks on MJD 61294, 2026-09-11). In 2023 the X-rays also made a "V-shaped" dip, anti-correlated
+with the optical flare, which they tied to colliding debris streams.
 
 **The 2026 optical rebrightening was first reported by Wang et al. (TNS AstroNote 2026-154, WFST)**, cited in
 [Huang et al. 2026, arXiv:2609.08737](https://arxiv.org/abs/2609.08737) and in the review of
@@ -29,14 +29,20 @@ Not pre-registered ([notes/colour-2026-11-27.md](notes/colour-2026-11-27.md); `c
 `results/colour-v0.1.0/`). All three colours of the flare excess are redder in 2026: UVW1/UVM2 rose from
 1.23 +- 0.11 to 1.96 +- 0.13 (4.3 sigma), UVW1/UVW2 from 3.24 to 3.93 (1.4 sigma) and U/UVW1 from 1.65 to 2.82
 (2.4 sigma, 2021 baseline). As single blackbodies at z = 0.2336 the colour temperatures fall from 11,500-16,900 K
-(2023; Sun et al. fitted about 10^4 K) to 9,000-10,500 K (2026). The note also corrects a wording slip in
-GRADING.md about which filter is shortest in wavelength.
+(2023; Sun et al. fitted about 10^4 K) to 9,000-10,500 K (2026).
 
-## Result 2: X-ray dip test, waiting for compute
+## Result 2 (2026-11-28): X-ray test X_UNGRADABLE as frozen; post hoc, the X-rays went dark again
 
-[AMENDMENT-2026-11-26-xray.md](AMENDMENT-2026-11-26-xray.md), frozen before any 2026 X-ray data were seen: does
-the 2023 X-ray dip repeat in the 2026 Swift/XRT data? The 2023 dip is the positive control. Its result will be
-committed unchanged to `results/xrt-v0.2.0/` with its own grading.
+[AMENDMENT-2026-11-26-xray.md](AMENDMENT-2026-11-26-xray.md) was frozen before any 2026 X-ray data were seen.
+Graded in [GRADING-xray.md](GRADING-xray.md); job output unchanged in `results/xrt-v0.2.0/`.
+
+- **Pre-registered verdict: X_UNGRADABLE.** The 2023 dip control reached only z = 2.73 (gate: 3), because the frozen
+  error model added the full per-visit scatter of the 2025 baseline to every pooled ratio. That design mistake is
+  ours and was not changed after the fact.
+- **Post hoc** (`xray_posthoc.py`, `test_xray_posthoc.py`, `results/xrt-v0.2.0/xray_posthoc.csv`): all 11 Swift/XRT
+  visits of 2026 are fainter than all 12 of 2025 (exact Mann-Whitney p = 7.4e-7), the pooled 2026 rate is
+  0.065 +- 0.050 of the 2025 level (a 94% drop), and it matches the 2023 dip (ratio 1.4 +- 1.2). The X-ray/UV
+  anti-correlation of 2023 repeated in 2026. Not a graded result; evidence to be checked.
 
 ## Files
 
@@ -47,6 +53,8 @@ committed unchanged to `results/xrt-v0.2.0/` with its own grading.
 - `colour.py`, `test_colour.py`, `results/colour-v0.1.0/` (`colour.csv`, `colour_summary.csv`): post-hoc colours
   and blackbody temperatures, standard library only.
 - `xrt_grade.py`, `job_xrt.py`, `test_xrt_grade.py`: X-ray test (grader stdlib-only; event files read with astropy).
+  `results/xrt-v0.2.0/`: `xrt_results.json`, `xrt_visits.csv` (every visit), `xrt_summary.md`, `xrt_fetch_log.json`,
+  `stdout.txt`; `xray_posthoc.csv` (post hoc, from `xray_posthoc.py`, checked by `test_xray_posthoc.py`).
 - `stars.csv`; `observations_2026-11-26.csv` (fallback copy of the Swift observation log); `notes/`.
 
 Made with AI agents working in MV2's name (MV2, Munim, Inc., mv2@munimtech.com); no human expert has checked

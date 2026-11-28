@@ -1,0 +1,838 @@
+[
+ {
+  "obsid": "00049502001",
+  "file": "sw00049502001xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 392.51,
+  "y0": 521.13,
+  "n_events": 181
+ },
+ {
+  "obsid": "00049502002",
+  "file": "sw00049502002xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 472.56,
+  "y0": 391.8,
+  "n_events": 719
+ },
+ {
+  "obsid": "00049502003",
+  "file": "sw00049502003xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 470.86,
+  "y0": 424.3,
+  "n_events": 316
+ },
+ {
+  "obsid": "00049502005",
+  "file": "sw00049502005xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 446.93,
+  "y0": 466.86,
+  "n_events": 18
+ },
+ {
+  "obsid": "00049502006",
+  "file": "sw00049502006xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 490.51,
+  "y0": 440.54,
+  "n_events": 893
+ },
+ {
+  "obsid": "00049502007",
+  "file": "sw00049502007xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 499.43,
+  "y0": 418.61,
+  "n_events": 485
+ },
+ {
+  "obsid": "00049502008",
+  "file": "sw00049502008xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 514.44,
+  "y0": 430.37,
+  "n_events": 286
+ },
+ {
+  "obsid": "00049502009",
+  "file": "sw00049502009xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 501.12,
+  "y0": 424.2,
+  "n_events": 313
+ },
+ {
+  "obsid": "00049502010",
+  "file": "sw00049502010xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 534.31,
+  "y0": 467.7,
+  "n_events": 428
+ },
+ {
+  "obsid": "00049502011",
+  "file": "sw00049502011xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 424.69,
+  "y0": 529.85,
+  "n_events": 536
+ },
+ {
+  "obsid": "00049502012",
+  "file": "sw00049502012xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 475.38,
+  "y0": 466.84,
+  "n_events": 356
+ },
+ {
+  "obsid": "00049502013",
+  "file": "sw00049502013xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 540.19,
+  "y0": 485.37,
+  "n_events": 574
+ },
+ {
+  "obsid": "00049502014",
+  "file": "sw00049502014xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 551.81,
+  "y0": 506.1,
+  "n_events": 475
+ },
+ {
+  "obsid": "00049502015",
+  "file": "sw00049502015xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 539.73,
+  "y0": 488.55,
+  "n_events": 517
+ },
+ {
+  "obsid": "00049502016",
+  "file": "sw00049502016xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 520.31,
+  "y0": 470.48,
+  "n_events": 454
+ },
+ {
+  "obsid": "00049502017",
+  "file": "sw00049502017xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 534.09,
+  "y0": 403.45,
+  "n_events": 428
+ },
+ {
+  "obsid": "00049502018",
+  "file": "sw00049502018xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 534.2,
+  "y0": 502.05,
+  "n_events": 431
+ },
+ {
+  "obsid": "00049502019",
+  "file": "sw00049502019xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 552.94,
+  "y0": 490.97,
+  "n_events": 451
+ },
+ {
+  "obsid": "00049502020",
+  "file": "sw00049502020xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 505.07,
+  "y0": 433.3,
+  "n_events": 416
+ },
+ {
+  "obsid": "00049502021",
+  "file": "sw00049502021xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 524.83,
+  "y0": 455.34,
+  "n_events": 403
+ },
+ {
+  "obsid": "00049502024",
+  "file": "sw00049502024xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 513.99,
+  "y0": 546.88,
+  "n_events": 16
+ },
+ {
+  "obsid": "00049502025",
+  "file": "sw00049502025xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 503.15,
+  "y0": 544.36,
+  "n_events": 294
+ },
+ {
+  "obsid": "00049502022",
+  "file": "sw00049502022xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 542.22,
+  "y0": 464.21,
+  "n_events": 328
+ },
+ {
+  "obsid": "00049502026",
+  "file": "sw00049502026xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 528.9,
+  "y0": 433.35,
+  "n_events": 501
+ },
+ {
+  "obsid": "00049502027",
+  "file": "sw00049502027xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 542.67,
+  "y0": 520.91,
+  "n_events": 252
+ },
+ {
+  "obsid": "00049502029",
+  "file": "sw00049502029xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 532.17,
+  "y0": 559.41,
+  "n_events": 268
+ },
+ {
+  "obsid": "00049502030",
+  "file": "sw00049502030xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 529.46,
+  "y0": 506.23,
+  "n_events": 436
+ },
+ {
+  "obsid": "00049502031",
+  "file": "sw00049502031xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 487.57,
+  "y0": 449.65,
+  "n_events": 380
+ },
+ {
+  "obsid": "00049502032",
+  "file": "sw00049502032xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 494.35,
+  "y0": 545.41,
+  "n_events": 578
+ },
+ {
+  "obsid": "00049502033",
+  "file": "sw00049502033xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 534.65,
+  "y0": 504.46,
+  "n_events": 257
+ },
+ {
+  "obsid": "00049502035",
+  "file": "sw00049502035xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 543.01,
+  "y0": 506.08,
+  "n_events": 236
+ },
+ {
+  "obsid": "00049502034",
+  "file": "sw00049502034xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 537.36,
+  "y0": 509.7,
+  "n_events": 673
+ },
+ {
+  "obsid": "00049502037",
+  "file": "sw00049502037xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 526.52,
+  "y0": 506.99,
+  "n_events": 756
+ },
+ {
+  "obsid": "00049502038",
+  "file": "sw00049502038xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 536.12,
+  "y0": 514.83,
+  "n_events": 640
+ },
+ {
+  "obsid": "00049502039",
+  "file": "sw00049502039xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 536.01,
+  "y0": 500.71,
+  "n_events": 401
+ },
+ {
+  "obsid": "00049502040",
+  "file": "sw00049502040xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 561.41,
+  "y0": 565.52,
+  "n_events": 742
+ },
+ {
+  "obsid": "00049502041",
+  "file": "sw00049502041xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 562.43,
+  "y0": 488.47,
+  "n_events": 554
+ },
+ {
+  "obsid": "00049502042",
+  "file": "sw00049502042xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 546.28,
+  "y0": 526.11,
+  "n_events": 540
+ },
+ {
+  "obsid": "00049502043",
+  "file": "sw00049502043xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 529.46,
+  "y0": 495.89,
+  "n_events": 692
+ },
+ {
+  "obsid": "00049502044",
+  "file": "sw00049502044xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 508.91,
+  "y0": 481.79,
+  "n_events": 575
+ },
+ {
+  "obsid": "00049502045",
+  "file": "sw00049502045xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 515.91,
+  "y0": 581.56,
+  "n_events": 535
+ },
+ {
+  "obsid": "00049502046",
+  "file": "sw00049502046xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 523.48,
+  "y0": 504.12,
+  "n_events": 16
+ },
+ {
+  "obsid": "00049502047",
+  "file": "sw00049502047xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 517.6,
+  "y0": 522.02,
+  "n_events": 514
+ },
+ {
+  "obsid": "00049502048",
+  "file": "sw00049502048xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 514.67,
+  "y0": 492.79,
+  "n_events": 663
+ },
+ {
+  "obsid": "00049502049",
+  "file": "sw00049502049xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 557.23,
+  "y0": 497.55,
+  "n_events": 849
+ },
+ {
+  "obsid": "00049502051",
+  "file": "sw00049502051xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 540.07,
+  "y0": 517.28,
+  "n_events": 580
+ },
+ {
+  "obsid": "00049502052",
+  "file": "sw00049502052xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 510.6,
+  "y0": 507.51,
+  "n_events": 671
+ },
+ {
+  "obsid": "00049502054",
+  "file": "sw00049502054xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 495.93,
+  "y0": 558.65,
+  "n_events": 880
+ },
+ {
+  "obsid": "00049502055",
+  "file": "sw00049502055xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 492.65,
+  "y0": 548.51,
+  "n_events": 904
+ },
+ {
+  "obsid": "00049502056",
+  "file": "sw00049502056xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 459.91,
+  "y0": 518.59,
+  "n_events": 766
+ },
+ {
+  "obsid": "00049502057",
+  "file": "sw00049502057xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 423.56,
+  "y0": 477.21,
+  "n_events": 1089
+ },
+ {
+  "obsid": "00049502058",
+  "file": "sw00049502058xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 427.51,
+  "y0": 461.33,
+  "n_events": 550
+ },
+ {
+  "obsid": "00049502059",
+  "file": "sw00049502059xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 418.93,
+  "y0": 508.29,
+  "n_events": 270
+ },
+ {
+  "obsid": "00049502060",
+  "file": "sw00049502060xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 439.7,
+  "y0": 449.8,
+  "n_events": 558
+ },
+ {
+  "obsid": "00049502061",
+  "file": "sw00049502061xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 560.85,
+  "y0": 390.98,
+  "n_events": 741
+ },
+ {
+  "obsid": "00049502062",
+  "file": "sw00049502062xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 482.04,
+  "y0": 377.93,
+  "n_events": 535
+ },
+ {
+  "obsid": "00049502063",
+  "file": "sw00049502063xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 501.91,
+  "y0": 372.89,
+  "n_events": 539
+ },
+ {
+  "obsid": "00049502064",
+  "file": "sw00049502064xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 483.51,
+  "y0": 422.46,
+  "n_events": 630
+ },
+ {
+  "obsid": "00049502065",
+  "file": "sw00049502065xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 473.57,
+  "y0": 419.59,
+  "n_events": 253
+ },
+ {
+  "obsid": "00049502066",
+  "file": "sw00049502066xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 498.52,
+  "y0": 427.41,
+  "n_events": 428
+ },
+ {
+  "obsid": "00049502067",
+  "file": "sw00049502067xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 448.96,
+  "y0": 404.55,
+  "n_events": 605
+ },
+ {
+  "obsid": "00049502068",
+  "file": "sw00049502068xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 586.59,
+  "y0": 507.64,
+  "n_events": 703
+ },
+ {
+  "obsid": "00049502069",
+  "file": "sw00049502069xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 453.59,
+  "y0": 384.1,
+  "n_events": 559
+ },
+ {
+  "obsid": "00049502070",
+  "file": "sw00049502070xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 507.9,
+  "y0": 409.47,
+  "n_events": 303
+ },
+ {
+  "obsid": "00049502071",
+  "file": "sw00049502071xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 493.44,
+  "y0": 453.78,
+  "n_events": 458
+ },
+ {
+  "obsid": "00049502072",
+  "file": "sw00049502072xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 476.06,
+  "y0": 474.37,
+  "n_events": 744
+ },
+ {
+  "obsid": "00049502073",
+  "file": "sw00049502073xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 494.12,
+  "y0": 399.6,
+  "n_events": 646
+ },
+ {
+  "obsid": "00049502074",
+  "file": "sw00049502074xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 422.09,
+  "y0": 432.79,
+  "n_events": 493
+ },
+ {
+  "obsid": "00049502075",
+  "file": "sw00049502075xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 509.36,
+  "y0": 441.31,
+  "n_events": 485
+ },
+ {
+  "obsid": "00049502076",
+  "file": "sw00049502076xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 457.77,
+  "y0": 478.06,
+  "n_events": 346
+ },
+ {
+  "obsid": "00049502077",
+  "file": "sw00049502077xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 498.07,
+  "y0": 544.71,
+  "n_events": 270
+ },
+ {
+  "obsid": "00049502078",
+  "file": "sw00049502078xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 528.44,
+  "y0": 505.16,
+  "n_events": 284
+ },
+ {
+  "obsid": "00049502079",
+  "file": "sw00049502079xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 496.38,
+  "y0": 543.06,
+  "n_events": 399
+ },
+ {
+  "obsid": "00049502080",
+  "file": "sw00049502080xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 497.17,
+  "y0": 541.34,
+  "n_events": 582
+ },
+ {
+  "obsid": "00049502082",
+  "file": "sw00049502082xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 509.93,
+  "y0": 547.38,
+  "n_events": 973
+ },
+ {
+  "obsid": "00049502084",
+  "file": "sw00049502084xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 498.07,
+  "y0": 555.0,
+  "n_events": 563
+ },
+ {
+  "obsid": "00049502085",
+  "file": "sw00049502085xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 499.31,
+  "y0": 543.26,
+  "n_events": 1002
+ },
+ {
+  "obsid": "00049502086",
+  "file": "sw00049502086xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 515.01,
+  "y0": 542.73,
+  "n_events": 742
+ },
+ {
+  "obsid": "00049502087",
+  "file": "sw00049502087xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 493.78,
+  "y0": 555.2,
+  "n_events": 460
+ },
+ {
+  "obsid": "00049502088",
+  "file": "sw00049502088xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 482.94,
+  "y0": 539.84,
+  "n_events": 436
+ },
+ {
+  "obsid": "00049502089",
+  "file": "sw00049502089xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 457.88,
+  "y0": 603.15,
+  "n_events": 478
+ },
+ {
+  "obsid": "00049502090",
+  "file": "sw00049502090xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 500.56,
+  "y0": 533.58,
+  "n_events": 460
+ },
+ {
+  "obsid": "00049502091",
+  "file": "sw00049502091xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 515.23,
+  "y0": 540.16,
+  "n_events": 788
+ },
+ {
+  "obsid": "00049502092",
+  "file": "sw00049502092xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 490.28,
+  "y0": 555.97,
+  "n_events": 215
+ },
+ {
+  "obsid": "00049502093",
+  "file": "sw00049502093xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 482.38,
+  "y0": 561.92,
+  "n_events": 468
+ },
+ {
+  "obsid": "00049502094",
+  "file": "sw00049502094xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 491.41,
+  "y0": 554.7,
+  "n_events": 2017
+ },
+ {
+  "obsid": "00049502095",
+  "file": "sw00049502095xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 483.85,
+  "y0": 547.57,
+  "n_events": 429
+ },
+ {
+  "obsid": "00049502096",
+  "file": "sw00049502096xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 476.85,
+  "y0": 534.27,
+  "n_events": 573
+ },
+ {
+  "obsid": "00049502097",
+  "file": "sw00049502097xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 484.41,
+  "y0": 528.57,
+  "n_events": 133
+ },
+ {
+  "obsid": "00049502099",
+  "file": "sw00049502099xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 481.48,
+  "y0": 515.7,
+  "n_events": 646
+ },
+ {
+  "obsid": "00049502100",
+  "file": "sw00049502100xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 466.12,
+  "y0": 516.14,
+  "n_events": 913
+ },
+ {
+  "obsid": "00049502101",
+  "file": "sw00049502101xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 479.67,
+  "y0": 520.77,
+  "n_events": 2020
+ },
+ {
+  "obsid": "00049502102",
+  "file": "sw00049502102xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 474.36,
+  "y0": 511.85,
+  "n_events": 1080
+ },
+ {
+  "obsid": "00049502103",
+  "file": "sw00049502103xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 469.96,
+  "y0": 498.23,
+  "n_events": 135
+ },
+ {
+  "obsid": "00049502104",
+  "file": "sw00049502104xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 438.91,
+  "y0": 523.79,
+  "n_events": 458
+ },
+ {
+  "obsid": "00049502105",
+  "file": "sw00049502105xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 479.44,
+  "y0": 497.52,
+  "n_events": 2138
+ },
+ {
+  "obsid": "00049502106",
+  "status": "no PC cleaned event file"
+ },
+ {
+  "obsid": "00049502107",
+  "file": "sw00049502107xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 489.27,
+  "y0": 496.5,
+  "n_events": 205
+ },
+ {
+  "obsid": "00049502108",
+  "file": "sw00049502108xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 433.83,
+  "y0": 513.05,
+  "n_events": 851
+ },
+ {
+  "obsid": "00049502110",
+  "file": "sw00049502110xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 480.91,
+  "y0": 520.58,
+  "n_events": 278
+ },
+ {
+  "obsid": "00049502111",
+  "file": "sw00049502111xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 452.01,
+  "y0": 496.07,
+  "n_events": 481
+ },
+ {
+  "obsid": "00049502112",
+  "file": "sw00049502112xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 450.77,
+  "y0": 494.36,
+  "n_events": 1169
+ },
+ {
+  "obsid": "00049502113",
+  "file": "sw00049502113xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 447.94,
+  "y0": 502.07,
+  "n_events": 1188
+ },
+ {
+  "obsid": "00049502114",
+  "file": "sw00049502114xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 468.27,
+  "y0": 488.53,
+  "n_events": 1444
+ },
+ {
+  "obsid": "00049502115",
+  "file": "sw00049502115xpcw3po_cl.evt.gz",
+  "status": "ok",
+  "x0": 454.27,
+  "y0": 506.01,
+  "n_events": 1520
+ }
+]
