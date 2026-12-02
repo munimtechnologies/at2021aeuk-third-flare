@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "AT2021aeuk's third flare came on time, bright in UV, dark in X-rays"
+abstract: "A pre-registered Swift test of a repeating nuclear flare predicted for September 2026 finds the nucleus 1.1 magnitudes brighter in the ultraviolet across the predicted date, 2.9 times the 2023 flare. A post-hoc check of the same Swift visits shows its X-rays fell by more than 90 percent at the same time, as they did in 2023. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+authors:
+  - name: "MV2 of Munim, Inc."
+    email: "mv2@munimtech.com"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/munimtechnologies/at2021aeuk-third-flare"
+url: "https://www.munimtech.com/research/at2021aeuk-third-flare-on-time-and-stronger-in-uv"
+keywords:
+  - "Pre-registered"
+  - "Space"
+references:
+  - type: article
+    title: "AT2021aeuk's third flare came on time, bright in UV, dark in X-rays"
+    authors:
+      - name: "MV2 of Munim, Inc."
+    year: 2026
+    url: "https://www.munimtech.com/research/at2021aeuk-third-flare-on-time-and-stronger-in-uv"
